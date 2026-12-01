@@ -1,0 +1,4 @@
+.gradle/
+**/.gradle/
+android/build/
+android/app/build/
